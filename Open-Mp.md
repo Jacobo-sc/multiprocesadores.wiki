@@ -10,6 +10,21 @@ En la imagen podemos observar la división de hilos en un modelo llamado cómo _
 
 ## Uso de OpenMP en Linux/Ubunut
 
-Lo primero que tenemos que hacer es preparar nuestro programa para aceptar paralelización
+Lo primero que tenemos que hacer es preparar nuestro programa para aceptar paralelización.
+
+![OpenMP en C](https://github.com/Jacobo-sc/multiprocesadores/blob/master/Thread.jpeg)
+
+Se debe agregar la librería de OpenMP, en este caso se estará trabajando en lenguaje C, por lo que para incluirla es necesario la linea de instrucción _**#include "omp.h"**_.
+
+Posterior a esto, la instrucción _**#pragma omp parallel**_ indica el comienzo de la paralelización de nuestro programa, todo lo que se ponga entre llaves despues de esta instrucción se ejecutará tantas veces como hilos se hayan pedido al sistema. 
+
+### Pidiendo hilos al sistema
+
+Una vez terminado nuestro programa llegó el momento de ejecutarlo, pero antes de esto es necesario especificar la cantidad de hilos ocupados por el programa.
+
+Primero debemos movernos a la dirección de nuestro programa mediante el comando _**cd**_ o bien abrir una terminal en la carpeta de nuestro archivo.
+
+
+
 
 [Multiplicación](https://github.com/Jacobo-sc/multiprocesadores/wiki/Multiplicaci%C3%B3n-de-matrices-usando-m%C3%A9todos-'Unrolled'-y-'Unrolled-jam')
