@@ -5,20 +5,29 @@ Para ciclos simples esta solución puede hacer más eficiente la ejecución de l
 
 Tal cómo podemos observar en la imagen, la solución es simple, con el fin de ahorrar saltos en las iteraciones del ciclo for, se añade un ejecución y se suma al incremento. 
 
-##Unrolled y Unrolled jam
+## Unrolled y Unrolled jam
+
 Para ciclos con arreglos bidimensionales se deben considerar dos métodos.
 Para esta demostración, ejecutaremos la multiplicación de dos matrices de igual tamaño y contenido de tal forma que: 
 
 [C]=[A]*[A]
 
+
 Primero observaremos la ejecución del código sin la aplicación de algún método de optimización, con el objetivo de medir los tiempos y comprobar el funcionamiento de los mismos.
 
+### Multiplicación de matrices
+
 ![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_normal.png)
+![Tiempo multiplicación](https://github.com/Jacobo-sc/multiprocesadores/blob/master/tiempo_multi.png)
 
-![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_unrolled_simple.png)
+### Multiplicación de matrices con método Unrolled
 
+![Multiplicación de matrices unrolled](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_unrolled_simple.png)
+![Tiempo multiplicación](https://github.com/Jacobo-sc/multiprocesadores/blob/master/tiempo_unrolled.png)
 
-![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_unrolled_jam.png)
+### Multiplicación de matrices con método Unrolled & jam
 
+![Multiplicación de matrices unrolled and jam](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_unrolled_jam.png)
+![Tiempo multiplicación](https://github.com/Jacobo-sc/multiprocesadores/blob/master/tiempo_unrolled_jam.png)
 
 [Transformación de una imagen a color en escala de grises, usando y sin usar MALLOC](https://github.com/Jacobo-sc/multiprocesadores/wiki/Transformaci%C3%B3n-de-una-imagen-a-color-en-escala-de-grises,-usando-y-sin-usar-MALLOC)
