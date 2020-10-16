@@ -17,17 +17,17 @@ Primero observaremos la ejecución del código sin la aplicación de algún mét
 
 ### Multiplicación de matrices
 
-![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_normal.png)
-![Tiempo multiplicación](https://github.com/Jacobo-sc/multiprocesadores/blob/master/tiempo_multi.png)
+![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/Imagenes/multiplicacion_normal.png)
+![Tiempo multiplicación](https://github.com/Jacobo-sc/multiprocesadores/blob/master/Imagenes/tiempo_multi.png)
 
 ### Multiplicación de matrices con método Unrolled
 
-![Multiplicación de matrices unrolled](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_unrolled_simple.png)
-![Tiempo multiplicación](https://github.com/Jacobo-sc/multiprocesadores/blob/master/tiempo_unrolled.png)
+![Multiplicación de matrices unrolled](https://github.com/Jacobo-sc/multiprocesadores/blob/master/Imagenes/multiplicacion_unrolled_simple.png)
+![Tiempo multiplicación](https://github.com/Jacobo-sc/multiprocesadores/blob/master/Imagenes/tiempo_unrolled.png)
 
 ### Multiplicación de matrices con método Unrolled & jam
 
-![Multiplicación de matrices unrolled and jam](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_unrolled_jam.png)
-![Tiempo multiplicación](https://github.com/Jacobo-sc/multiprocesadores/blob/master/tiempo_unrolled_jam.png)
+![Multiplicación de matrices unrolled and jam](https://github.com/Jacobo-sc/multiprocesadores/blob/master/Imagenes/multiplicacion_unrolled_jam.png)
+![Tiempo multiplicación](https://github.com/Jacobo-sc/multiprocesadores/blob/master/Imagenes/tiempo_unrolled_jam.png)
 
 [Transformación de una imagen a color en escala de grises, usando y sin usar MALLOC](https://github.com/Jacobo-sc/multiprocesadores/wiki/Transformaci%C3%B3n-de-una-imagen-a-color-en-escala-de-grises,-usando-y-sin-usar-MALLOC)
