@@ -30,5 +30,6 @@ Para ejecutar programas con OpenMP es necesario correr el comando _`gcc -fopenmp
 Una vez compilado mediante _`gcc`_, debemos especificar el número de hilos mediante  _`export OMP_NUM_THREADS=4`_ y finalmente _`/a.out`_ para obtener la salida. 
 
 
+[Código de la sección](https://github.com/Jacobo-sc/multiprocesadores/tree/master/OpenMP)
 
 [Multiplicación de matríces](https://github.com/Jacobo-sc/multiprocesadores/wiki/Multiplicaci%C3%B3n-de-matrices-usando-m%C3%A9todos-'Unrolled'-y-'Unrolled-jam')
