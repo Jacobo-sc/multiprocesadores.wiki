@@ -12,7 +12,7 @@ En la imagen podemos observar la división de hilos en un modelo llamado cómo _
 
 Lo primero que tenemos que hacer es preparar nuestro programa para aceptar paralelización.
 
-![OpenMP en C](https://github.com/Jacobo-sc/multiprocesadores/blob/master/threads.png)
+![OpenMP en C](https://github.com/Jacobo-sc/multiprocesadores/blob/master/Imagenes/threads.png)
 
 Se debe agregar la librería de OpenMP, en este caso se estará trabajando en lenguaje C, por lo que para incluirla es necesario la linea de instrucción _`#include "omp.h"`_.
 
@@ -24,7 +24,7 @@ Una vez terminado nuestro programa llegó el momento de ejecutarlo, pero antes d
 
 Primero debemos movernos a la dirección de nuestro programa mediante el comando `cd` o bien abrir una terminal en la carpeta de nuestro archivo.
 
-![](https://github.com/Jacobo-sc/multiprocesadores/blob/master/console_prueba.png)
+![](https://github.com/Jacobo-sc/multiprocesadores/blob/master/Imagenes/console_prueba.png)
 
 Para ejecutar programas con OpenMP es necesario correr el comando _`gcc -fopenmp`_ seguido del nombre de nuestro archivo.c
 Una vez compilado mediante _`gcc`_, debemos especificar el número de hilos mediante  _`export OMP_NUM_THREADS=4`_ y finalmente _`/a.out`_ para obtener la salida. 
