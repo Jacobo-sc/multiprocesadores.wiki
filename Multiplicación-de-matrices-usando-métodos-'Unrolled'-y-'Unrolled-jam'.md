@@ -15,7 +15,7 @@ Primero observaremos la ejecución del código sin la aplicación de algún mét
 
 ![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_normal.png)
 
-![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_unrolled.png)
+![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_unrolled_simple.png)
 
 
 ![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_unrolled_jam.png)
