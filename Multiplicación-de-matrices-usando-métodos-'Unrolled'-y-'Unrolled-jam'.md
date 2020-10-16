@@ -13,10 +13,12 @@ Para esta demostración, ejecutaremos la multiplicación de dos matrices de igua
 
 Primero observaremos la ejecución del código sin la aplicación de algún método de optimización, con el objetivo de medir los tiempos y comprobar el funcionamiento de los mismos.
 
+![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_normal.png)
+
+![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_unrolled.png)
 
 
-
-
+![Multiplicación de matrices](https://github.com/Jacobo-sc/multiprocesadores/blob/master/multiplicacion_unrolled_jam.png)
 
 
 [Transformación de una imagen a color en escala de grises, usando y sin usar MALLOC](https://github.com/Jacobo-sc/multiprocesadores/wiki/Transformaci%C3%B3n-de-una-imagen-a-color-en-escala-de-grises,-usando-y-sin-usar-MALLOC)
